@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "915891298006",
+    "project_id": "emotica-b54e9",
+    "storage_bucket": "emotica-b54e9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:915891298006:android:20482bef96ed8c48cc3377",
+        "android_client_info": {
+          "package_name": "com.example.emotica_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAw6bv0-25MNdrEEbq1oUOTtpSahCC4ljU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
